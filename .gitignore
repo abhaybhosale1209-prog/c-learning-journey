@@ -1,0 +1,6 @@
+# Compiled C programs
+hello
+*.out
+
+# Object files
+*.o
